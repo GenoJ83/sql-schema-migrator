@@ -1,0 +1,9 @@
+-- up
+CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    email TEXT NOT NULL UNIQUE,
+    created_at TEXT NOT NULL
+);
+
+-- down
+DROP TABLE IF EXISTS users;
